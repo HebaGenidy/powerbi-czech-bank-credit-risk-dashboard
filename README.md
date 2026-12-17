@@ -17,8 +17,7 @@ An end-to-end interactive **4-page Power BI Dashboard** analyzing Czech Bank’s
 - [Key Business Insights](#-key-business-insights)
 - [Strategic Recommendations](#-strategic-recommendations)
 - [Data Modeling & Technical Stack](#-data-modeling--technical-stack)
-- [Repository Structure](#-repository-structure)
-- [Author & Connect](#-author--connect)
+
 
 ---
 
